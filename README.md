@@ -27,7 +27,7 @@ My LeetCode solutions in Java and SQL, updated regularly.
 ## 🛠️ Skills
 - **Languages:** Python, Java, SQL, HTML, CSS
 - **Backend:** FastAPI
-- **Frontend:** Javascript
+- **Frontend:** Javascript,React
 - **AI/ML:** ML, YOLOv8, scikit-learn, RAG
 - **Tools:** Git, Docker
 
