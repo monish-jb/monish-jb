@@ -1,4 +1,4 @@
-# Hi, I'm Monish J Balasubramainam👋
+# Hi, I'm Monish J Balasubramaniam👋
 
 Aspiring data engineer who likes building end-to-end applications with Python.
 I practise Java and SQL problem solving, and I'm exploring AI agents and computer vision.
